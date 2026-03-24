@@ -1,0 +1,11 @@
+# DVC pipeline stages
+# Define your ML pipeline stages here
+# Example:
+# stages:
+#   data_ingestion:
+#     cmd: python src/<project>/pipeline/stage_01_data_ingestion.py
+#     deps:
+#       - src/<project>/pipeline/stage_01_data_ingestion.py
+#       - config/config.yaml
+#     outs:
+#       - artifacts/data_ingestion
