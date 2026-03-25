@@ -1,2 +1,9 @@
+[settings]
+python.uv_venv_auto = "create|source"
+
 [tools]
-python = "3.12"
+python = "3.11"
+uv = 'latest'
+
+[env]
+_.python.venv = ".venv"
